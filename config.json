@@ -1,0 +1,9 @@
+{
+    "keywords": ["iphone", "iphone12", "iphone13", "iphone14", "iphone15", "iphone16", "cassé", "ne fonctionne plus", "HS", "for parts"],
+    "max_price": 60,
+    "brand": "apple",
+    "countries": ["fr", "be", "nl", "de", "es", "it", "pt", "at"],
+    "telegram_token": "8266407783:AAEsJixhx2JHqOPhcCnq092hvPAeM03eo7U",
+    "telegram_chat_id": "2051470037",
+    "scan_interval_seconds": 20
+}
